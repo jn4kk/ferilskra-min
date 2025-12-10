@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="is">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ferilskrá — Þitt nafn</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+  <meta name="description" content="Ferilskrá á netinu">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <h1 id="name">Jon Matthiasson</h1>
+        <p id="title">Verslunarmaður / Þjónusta</p>
+      </div>
+      <div class="actions">
+        <button id="themeToggle" class="btn small">Þema</button>
+        <a class="btn" href="resume.html">Ferilskrá</a>
+        <a id="downloadBtn" class="btn primary" href="resume.pdf" download style="display:none">Sækja PDF</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <section class="card profile">
+      <div class="profile-inner">
+        <div class="avatar">
+          <img id="photo" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240'><rect width='100%25' height='100%25' fill='%23FFD54A' rx='24'/><g transform='translate(60,50)' fill='%23FFFFFF'><circle cx='60' cy='40' r='34'/><path d='M0 140c0-25 35-46 60-46s60 21 60 46v6H0v-6z'/></g></svg>" alt="Mynd af mér"/>
+        </div>
+        <div class="contact">
+          <p class="summary" id="summary">Frá 2023 til 2025 vann ég hjá Krónan. Ég tók aðallega við pöntunum með heimsendingu og aðstoðaði einnig í versluninni. Ég legg mikla áherslu á þjónustu við viðskiptavini og hraðvirkt vinnulag.</p>
+          <ul class="contact-list">
+            <li><strong>Netfang:</strong> <a href="mailto:jonma25@tskoli.is">jonma25@tskoli.is</a></li>
+            <li><strong>Sími:</strong> +354 778 5796</li>
+            <li><strong>Borg:</strong> Hafnarfjörður</li>
+            <li><strong>Tenglar:</strong> <a href="#">GitHub</a> • <a href="#">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card work" id="experience">
+      <h2>Starfsreynsla</h2>
+      <div class="item">
+        <h3>Krónan — Verslunarmaður / Pöntunarþjónusta</h3>
+        <p class="meta">2023 — 2025</p>
+        <ul>
+          <li>Tek á móti pöntunum og undirbjó heimsendingar.</li>
+          <li>Aðstoðaði við sölu og þjónustu í versluninni, tryggði góða upplifun fyrir viðskiptavini.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card education" id="education">
+      <h2>Menntun</h2>
+      <div class="item">
+        <h3>Tallinna Kunstigümnaasium — Framhaldsskóli</h3>
+        <p class="meta">Ár: ekki tilgreint</p>
+        <p>Menntun í listum / almennt nám.</p>
+      </div>
+    </section>
+
+    <section class="card skills" id="skills">
+      <h2>Hæfni</h2>
+      <div class="chips">
+        <span>Þjónusta við viðskiptavini</span>
+        <span>Pöntunakerfi</span>
+        <span>Skipulag lager</span>
+        <span>Samskipti</span>
+        <span>Íslenska</span>
+        <span>Enska</span>
+      </div>
+    </section>
+
+    <section class="card languages" id="languages">
+      <h2>Tungumál</h2>
+      <ul>
+        <li><strong>Íslenska:</strong> Móðurmál / Fluent</li>
+        <li><strong>Русский:</strong> Góður / Good</li>
+        <li><strong>Eesti:</strong> Góður / Good</li>
+        <li><strong>Enska:</strong> Góður / Good</li>
+      </ul>
+    </section>
+
+    <section class="card projects" id="projects">
+      <h2>Verkefni</h2>
+      <div class="item">
+        <h3>Verkefni: Skipulag pöntunarþjónustu</h3>
+        <p class="meta">Stutt lýsing: Unnið að flæðisbótum pöntunarkerfis og stuðlað að hraðari afhendingu.</p>
+      </div>
+      <div class="item">
+        <h3>Verkefni: Verslunarþjónusta</h3>
+        <p class="meta">Stutt lýsing: Aðstoð við daglega rekstur verslunar og þjónustustjórnun.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>© <span id="year"></span> Þitt nafn — Ferilskrá búin til með sniðmátinu.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
